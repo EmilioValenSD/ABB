@@ -1,0 +1,11 @@
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\bin\Debug\ABB_S9.exe.config
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\bin\Debug\ABB_S9.exe
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\bin\Debug\ABB_S9.pdb
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.Form1.resources
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.Properties.Resources.resources
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.csproj.GenerateResource.cache
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.exe
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.pdb
+C:\Users\UPN\Documents\ABB_S9\ABB_S9\obj\Debug\ABB_S9.exe.config
